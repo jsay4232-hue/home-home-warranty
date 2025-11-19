@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Home Warranty</title>
+
+<style>
+body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; color:#333;}
+header {background:#0d5db8; color:#fff; padding:50px 20px; text-align:center;}
+header h1 {margin:0; font-size:2.8rem;}
+header p {font-size:1.2rem; margin-top:10px;}
+
+nav {background:#ffffff; padding:15px; text-align:center; position:sticky; top:0; box-shadow:0 2px 4px rgba(0,0,0,0.1);}
+nav a {margin:0 18px; text-decoration:none; color:#0d5db8; font-weight:bold;}
+
+.section {padding:40px 20px; max-width:1000px; margin:auto;}
+h2 {color:#0d5db8; margin-bottom:20px;}
+
+.plans {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+.plan-box {background:#fff; padding:20px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+.plan-box h3 {margin-top:0;}
+
+.coverage-list ul {columns:2; padding-left:20px;}
+
+.testimonial {background:#fff; padding:20px; margin-bottom:15px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+
+form {background:#fff; padding:25px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+input, textarea {
+    width:100%; padding:12px; margin-bottom:12px;
+    border:1px solid #ccc; border-radius:5px;
+    font-size:1rem;
+}
+button {
+    background:#0d5db8; color:#fff; padding:12px 20px;
+    border:none; border-radius:5px; cursor:pointer; font-size:1rem;
+}
+button:hover {background:#094a8f;}
+
+.consent-box {font-size:0.85rem; background:#eef3ff; padding:15px; 
+    border-radius:8px; border-left:4px solid #0d5db8;}
+
+footer {
+    text-align:center; padding:25px; background:#0d5db8;
+    color:#fff; margin-top:40px; font-size:0.9rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Home Home Warranty</h1>
+    <p>Your trusted protection for systems & appliances you depend on every day.</p>
+    <button onclick="location.href='#quote'">Get a Free Quote</button>
+</header>
+
+<nav>
+    <a href="#plans">Plans</a>
+    <a href="#coverage">Coverage</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#quote">Free Quote</a>
+</nav>
+
+<section class="section" id="plans">
+    <h2>Our Warranty Plans</h2>
+    <div class="plans">
+        <div class="plan-box">
+            <h3>Essential Plan</h3>
+            <p>Budget-friendly coverage for major home systems.</p>
+            <strong>Starting at $XX/mo</strong>
+        </div>
+
+        <div class="plan-box">
+            <h3>Complete Home Plan</h3>
+            <p>Systems + appliances. Our most popular protection plan.</p>
+            <strong>Starting at $XX/mo</strong>
+        </div>
+
+        <div class="plan-box">
+            <h3>Premium Protection</h3>
+            <p>Best coverage with fewer exclusions and enhanced benefits.</p>
+            <strong>Starting at $XX/mo</strong>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="coverage">
+    <h2>What We Cover</h2>
+    <div class="coverage-list">
+        <ul>
+            <li>HVAC (Heating & Cooling)</li>
+            <li>Electrical Systems</li>
+            <li>Plumbing Systems</li>
+            <li>Water Heaters</li>
+            <li>Refrigerators</li>
+            <li>Ovens & Ranges</li>
+            <li>Dishwashers</li>
+            <li>Washer & Dryer</li>
+            <li>Built-in Microwaves</li>
+            <li>Optional Pool/Spa Equipment</li>
+        </ul>
+    </div>
+</section>
+
+<section class="section" id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="testimonial">“Fast claims process and saved me $1,300 on an AC repair!” — Sarah M.</div>
+    <div class="testimonial">“Friendly support and reliable technicians. Highly recommend.” — Jason K.</div>
+</section>
+
+<section class="section" id="quote">
+    <h2>Get Your Free Home Warranty Quote</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="text" placeholder="Phone Number" required>
+        <input type="text" placeholder="Home Address" required>
+
+        <!-- UPDATED CONSENT SCRIPT BELOW -->
+        <div class="consent-box">
+            <label>
+                <input type="checkbox" required>
+                Yes, send me texts from Home Home Warranty.
+            </label>
+            <p>
+                By entering my information & submitting for a free quote, I provide my electronic
+                signature in which I consent and agree to the Terms & Privacy Policy.
+                By checking this box I agree to receive marketing and promotional text messages from
+                Home Home Warranty. Message frequency varies. Reply Help for Info, Stop to Opt-out.
+                Msg and Data rates may apply.
+            </p>
+        </div>
+
+        <button type="submit">Get My Free Quote</button>
+    </form>
+</section>
+
+<footer>
+    © 2025 Home Home Warranty — All Rights Reserved
+</footer>
+
+</body>
+</html>
